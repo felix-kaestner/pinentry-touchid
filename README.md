@@ -1,3 +1,5 @@
+
+
 # Pinentry-TouchID
 
 Custom GPG pinentry program for macOS that allows using Touch ID for retrieving the key passphrase from the macOS keychain. (MacBook Pro with TouchID only)
@@ -21,7 +23,7 @@ Download pre-build `pinentry-touchid` binaries from the [GitHub Releases page](h
 
 ```sh
 $ VERSION=$(curl -fsSL https://api.github.com/repos/felix-kaestner/pinentry-touchid/releases/latest | jq -r .tag_name)
-$ curl -fsSL -o pinentry-touchid "https://github.com/felix-kaestner/pinentry-touchid/releases/download/${VERSION}/pinentry-touchid-${VERSION}-$(uname -s)-$(uname -m)"
+$ curl -fsSL -o pinentry-touchid "https://github.com/felix-kaestner/pinentry-touchid/releases/download/${VERSION}/pinentry-touchid-${VERSION}-darwin-$(uname -m)"
 $ mv pinentry-touchid /usr/local/bin/pinentry-touchid
 ```
 
